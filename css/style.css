@@ -1,6 +1,6 @@
 :root {
     --primaryText: #fc95d3;
-    --secondaryText: #fa89f4;
+    --secondaryText: #ff4d91;
     --primary: rgba(254, 205, 229, 0.8);
     --secondary: rgba(255, 230, 242, 0.8);
     --buttonHover:rgba(234, 20, 131, 0.8);
@@ -34,7 +34,7 @@ body {
     background-attachment: fixed;
     /* Resizes the background image to cover the entire container */
     background-size: cover;
-    font-family: "Indie Flower", cursive;
+    font-family: "Merriweather", serif;
     line-height: 1.5;
     font-size: 18px;
     display: flex;
